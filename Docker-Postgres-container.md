@@ -37,3 +37,18 @@ Setup the Tables:
 Install the Data:
 
     psql -d conference_app -f insert_data.sql
+
+## Docker commands
+
+- Stop container: ```docker-compose down```
+
+- List running containers: ```docker container ps```
+
+- List stopped containers: ```docker container ps```
+
+- To remove the container ```docker rm idContainer```
+
+- List images: ```docker images```
+
+- Remove images: ```docker rmi idImagem```
+
